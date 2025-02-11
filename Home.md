@@ -6,7 +6,4 @@ La phase de documentation concernant la mise en place de notre problématique s'
 
 
 
-Les données récoltées proviennent de l'open data comme : 
-Transport Data Gouv : https://transport.data.gouv.fr/datasets?insee_commune=38185&page=2 
-Metropole Grenoble https://data.metropolegrenoble.fr
-Data Gouv : https://www.data.gouv.fr/fr/
+Les données récoltées proviennent de l'open data comme : Transport Data Gouv https://transport.data.gouv.fr/datasetsinsee_commune=38185&page=2 de la Metropole Grenoble https://data.metropolegrenoble.fr de Data Gouv : https://www.data.gouv.fr/fr/ ou bien de sites comme Kaggle : https://www.kaggle.com ou Hugging face : https://huggingface.co 
