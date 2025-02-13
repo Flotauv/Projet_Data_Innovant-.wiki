@@ -4,7 +4,7 @@ Les parties I et II représentent les informations concernant le notebook "Livra
 
 La partie III représente les informations concernant le notebook "Livrable 3 Notebooks et Datasets/Notebooks/legende(Partie2).py" et "Livrable 3 Notebooks et Datasets/Notebooks/stream(Partie2).py"
 
-<u>**I. Le récupération des données **<u>
+**<u>I. Le récupération des données <u>**
 
 Pour réaliser cette carte, on a utilisé plusieurs jeux de données. Ces jeux de données ont été dans un premier temps récupérer. Vous trouverez à la suite des informations sur les jeux de données.
   
@@ -29,6 +29,7 @@ ___Variables étudiées___ : Nombre d’habitants en résidence principal par co
 
 
 **C. Nombre et emplacement des arceaux à vélo **
+
 Ce jeu de données contient les emplacements et le nombre des arceaux à vélo présents dans la commune de Grenoble.
 
 ___lien___: https://www.data.gouv.fr/fr/datasets/les-arceaux-a-velo-sur-le-territoire-de-grenoble/
@@ -39,6 +40,7 @@ ___Variables étudiées___: Identification de l’arceau, coordonnées géograph
 
 
 **D. Comptages du nombre de trajets moyen journalier et leurs emplacements dans la région Grenobloise **
+
 Ce jeu de données contient les résultats des comptages réalisés dans la région grenobloise selon différents mode de transport et  particulièrement sur les trajets à vélo. 
 
 ___lien___: https://www.data.gouv.fr/fr/datasets/resultats-de-l-observatoire-des-comptages-de-mobilite/
