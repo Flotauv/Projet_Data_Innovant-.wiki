@@ -68,4 +68,12 @@ Enfin on exporte sous le nom communes_pistes.csv
 
 On ne conserve que l'année 2022 et que les trajets moyens journaliers ainsi que les points géographiques.
 On calcule les rayons des cercles qui seront affichés sur la carte afin que la surface soit proportionnelle à la valeur. 
+On inverse latitude et longitude pour garder une forme de cohérence entre les données géographiques des différents csv. 
+Enfin on exporte sous le nom comptages.csv
 
+**D. Arceaux **
+
+On convertit le jeu de données en tant que Geodataframe. 
+On inverse la latitude et la longitude pour garder une forme de cohérence entre les données géographiques des différents csv. 
+On calcule les rayons des cercles qui seront affichés sur la carte afin que la surface soit proportionnelle à la valeur. 
+Enfin on exporte sous le nom Arceaux2.csv
