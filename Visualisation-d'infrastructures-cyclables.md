@@ -8,7 +8,9 @@ La partie III représente les informations concernant le notebook "Livrable 3 No
 
 Pour réaliser cette carte, on a utilisé plusieurs jeux de données. Ces jeux de données ont été dans un premier temps récupérer. Vous trouverez à la suite des informations sur les jeux de données.
   
+
 **A. Pistes cyclables de la métropole de Grenoble**
+
 Ce jeu de données contient les pistes cyclables présentes dans la métropole grenobloise et notamment leurs données géographiques. 
 
 ___lien___ : https://www.data.gouv.fr/fr/datasets/pistes-cyclables-de-la-metropole-de-grenoble/
@@ -19,6 +21,7 @@ ___Variables étudiées___ : localisation des pistes cyclables
 
 
 **B. Recensement Insee**
+
 Ce jeu de données contient le recensement de la population depuis Insee (Institut nationale de la statistique et des études économiques)
 
 ___lien___ : [Fiche - Série historique du recensement de la population | Insee](https://catalogue donnees.insee.fr/fr/catalogue/recherche/DS_RP_SERIE_HISTORIQUE)
@@ -28,7 +31,7 @@ ___Qualité___ : Très bonne
 ___Variables étudiées___ : Nombre d’habitants en résidence principal par communes par année
 
 
-**C. Nombre et emplacement des arceaux à vélo **
+**C. Nombre et emplacement des arceaux à vélo**
 
 Ce jeu de données contient les emplacements et le nombre des arceaux à vélo présents dans la commune de Grenoble.
 
@@ -39,7 +42,7 @@ ___Qualité___ : Problèmes sur les métadonnées / Manque de contexte et de doc
 ___Variables étudiées___: Identification de l’arceau, coordonnées géographiques, nombre d’arceaux, type d’arceau, date de création.
 
 
-**D. Comptages du nombre de trajets moyen journalier et leurs emplacements dans la région Grenobloise **
+**D. Comptages du nombre de trajets moyen journalier et leurs emplacements dans la région Grenobloise**
 
 Ce jeu de données contient les résultats des comptages réalisés dans la région grenobloise selon différents mode de transport et  particulièrement sur les trajets à vélo. 
 
@@ -59,7 +62,8 @@ Dans un second temps, nous avons transformer les données pour ensuite les visua
 Il est nécessaire de convertir les données en objets géométriques puis de les nettoyer, puis de transformer en Geodataframe puis de définir le CRS sur 3857. 
 Enfin on exporte sous le nom Pistes.csv
 
-**B. Recensement Insee + Pistes cyclables = communes_pistes.csv **
+
+**B. Recensement Insee + Pistes cyclables = communes_pistes.csv**
 
 Il faut filtrer les codes communales des villes limitrophes à Grenoble. On filtre pour ne garder que les communes, que les résidences principales, que la population des ménages, que l'année 2021 et on ajoute les noms des communes.
 Il faut ensuite télécharger les limites administratives de chaque commune et les ajouter au dataframe.
@@ -70,14 +74,14 @@ Pour créer le fichier communes_pistes.csv, il est nécessaire de calculer la di
 
 Enfin on exporte sous le nom communes_pistes.csv
 
-**C. Comptages **
+**C. Comptages**
 
 On ne conserve que l'année 2022 et que les trajets moyens journaliers ainsi que les points géographiques.
 On calcule les rayons des cercles qui seront affichés sur la carte afin que la surface soit proportionnelle à la valeur. 
 On inverse latitude et longitude pour garder une forme de cohérence entre les données géographiques des différents csv. 
 Enfin on exporte sous le nom comptages.csv
 
-**D. Arceaux **
+**D. Arceaux**
 
 On convertit le jeu de données en tant que Geodataframe. 
 On inverse la latitude et la longitude pour garder une forme de cohérence entre les données géographiques des différents csv. 
