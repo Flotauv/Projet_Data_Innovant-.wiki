@@ -92,7 +92,12 @@ Enfin on exporte sous le nom Arceaux2.csv
 
 **A. La carte**
 
+La carte est réalisé avec les librairies streamlit, folium geodandas et shapely. Le but de cette carte est de pouvoir afficher ou non certaines caractéristiques comme les arceaux, les pistes cyclables, les stationnement métro vélo ou encore les résultats des comptages de vélo. 
+
 **B. La légende**
+
+La légende a été fait dans un autre notebook, le résultat de celui ci étant une image que l'on a ajouté directement dans le streamlit. Celle ci ne nécessitant pas d'être interactive, il était plus rapide de simplement ajouter l'image dans le streamlit que de la générer à chaque fois que l'on vient dans sur la page. 
 
 **C. La matrice**
 
+La matrice avec les KPI calculé précédemment comme Km_de_pistes/densité par commune permet d'ajouter des informations complémentaires permettant la bonne interprétation de la page.
