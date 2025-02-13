@@ -50,7 +50,7 @@ ___Qualité___: Description des données présente, documentation absente, couve
 ___Variables étudiées___: Identifiant du site de comptage, localisation géographique, type de comptage, date et heure de comptage, nombre de passages, sens de circulation
 
 
-<u>**II. La transformation des données **<u>
+**<u>II. La transformation des données <u>**
 
 Dans un second temps, nous avons transformer les données pour ensuite les visualiser sur streamlit. 
 
@@ -84,7 +84,7 @@ On inverse la latitude et la longitude pour garder une forme de cohérence entre
 On calcule les rayons des cercles qui seront affichés sur la carte afin que la surface soit proportionnelle à la valeur. 
 Enfin on exporte sous le nom Arceaux2.csv
 
-**III. Visualisation sur streamlit**
+**<u>III. Visualisation sur streamlit<u>**
 
 **A. La carte**
 
