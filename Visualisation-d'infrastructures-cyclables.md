@@ -1,5 +1,9 @@
 Le but de cette page est principalement de visualiser la corrélation entre les usages du vélo et les politiques publiques communales et plus particulièrement avec les infrastructures. 
 
+Les parties I et II représentent les informations concernant le notebook "Livrable 3 Notebooks et Datasets/Notebooks/Pour_streamlit (Partie 2).ipynb"
+
+La partie III représente les informations concernant le notebook "Livrable 3 Notebooks et Datasets/Notebooks/legende(Partie2).py" et "Livrable 3 Notebooks et Datasets/Notebooks/stream(Partie2).py"
+
 <u>**I. Le récupération des données **<u>
 
 Pour réaliser cette carte, on a utilisé plusieurs jeux de données. Ces jeux de données ont été dans un premier temps récupérer. Vous trouverez à la suite des informations sur les jeux de données.
@@ -77,3 +81,12 @@ On convertit le jeu de données en tant que Geodataframe.
 On inverse la latitude et la longitude pour garder une forme de cohérence entre les données géographiques des différents csv. 
 On calcule les rayons des cercles qui seront affichés sur la carte afin que la surface soit proportionnelle à la valeur. 
 Enfin on exporte sous le nom Arceaux2.csv
+
+**III. Visualisation sur streamlit**
+
+**A. La carte**
+
+**B. La légende**
+
+**C. La matrice**
+
