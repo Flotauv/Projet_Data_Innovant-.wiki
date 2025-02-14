@@ -3,6 +3,8 @@
 
 Travail sur cinq jeux de données : 2020, 2021, 2022, 2023 et 2024. Chaque jeu de données décrit le trajet type de l'utilisateur (modes de transport utilisés et kilomètres parcourus pour chaque mode) et le compare au trajet réalisé le jour du challenge mobilité.
 
+**Ces jeux de données ne sont pas ouverts au public.**
+
 Intitulés des jeux de données:
 2020_ChallengeMobilite_9-24-2020_9_7 EXTRACTION
 2021_ChallengeMobilite21_v2
