@@ -1,1 +1,0 @@
-Cette page a pour but d'identifier comment les mobilités des personnes/étudiants se rendant sur le campus de Saint Martin d'Hères évoluent. 
